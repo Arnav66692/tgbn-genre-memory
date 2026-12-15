@@ -2,6 +2,17 @@
 
 A CPU model for [TGB tgbn-genre](https://tgb.complexdatalab.com/docs/nodeprop/#tgbn-genre). It builds a 22-genre shortlist from earlier listening events and reranks it with a small shared network. The model can use another listener’s past listening history. It never uses that listener’s target, the current query group or future edges to build a feature.
 
+## Five-run results
+
+| Split | NDCG@10, mean ± sample SD | Dates | Listener queries |
+|---|---:|---:|---:|
+| Validation | 0.530067807 ± 0.000236964 | 163 | 36,620 |
+| Test | **0.537666934 ± 0.000265859** | 166 | 32,151 |
+
+These are author-reported measurements using the official TGB evaluator. See the [technical report](REPORT.md), [frozen validation records](results/validation.json) and [five final runs](results/final.json). The [public leaderboard](https://tgb.complexdatalab.com/docs/leader_nodeprop/#tgbn-genre) is maintained by TGB.
+
+Run `python3 verify_results.py` to verify the committed file hashes, model and prediction agreement across the two runs, and aggregate arithmetic using the Python standard library. This check does not download data or retrain the model.
+
 ## Reproduce
 
 Use Python 3.12, curl, and a machine with at least 3 GB of free RAM and 1 GB of free working disk after dependency installation. This repository contains no dataset rows, credentials or model checkpoints.
