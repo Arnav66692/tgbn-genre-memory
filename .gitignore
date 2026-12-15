@@ -1,0 +1,13 @@
+.venv/
+.ruff_cache/
+__pycache__/
+*.pyc
+*.def
+*.part
+*.npz
+*.npy
+*.pt
+*.pth
+*.zip
+data/
+.DS_Store

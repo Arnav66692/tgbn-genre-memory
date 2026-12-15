@@ -1,0 +1,11 @@
+# CPython 3.12.13, CPU. No PyG extension or GPU required.
+numpy==2.2.6
+pandas==3.1.2
+scikit-learn==1.7.2
+scipy==1.18.1
+py-tgb==2.3.0
+torch==2.8.0
+clint==0.5.1
+args==0.1.0
+requests==2.34.2
+tqdm==4.70.1
