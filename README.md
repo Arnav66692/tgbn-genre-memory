@@ -44,4 +44,4 @@ The reference environment uses Python 3.12.13, NumPy 2.2.6, PyTorch 2.8.0 and py
 - [Controls](baseline.py) reproduce the moving average and an event-only heuristic on validation.
 - [Tests](test_protocol.py) cover time boundaries, ties, cold starts, ordering and the training cutoff.
 
-The [official dataset](https://tgb.complexdatalab.com/docs/nodeprop/#tgbn-genre) is distributed separately by TGB under the MIT license. See the [TGB paper](https://arxiv.org/abs/2307.01026) and [TGB project](https://github.com/shenyangHuang/TGB) for benchmark details. AI assistance was used in development, evaluation and documentation.
+The [official dataset](https://tgb.complexdatalab.com/docs/nodeprop/#tgbn-genre) is distributed separately by TGB under the MIT license. See the [TGB paper](https://arxiv.org/abs/2307.01026) and [TGB project](https://github.com/shenyangHuang/TGB) for benchmark details.
